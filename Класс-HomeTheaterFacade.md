@@ -1,5 +1,5 @@
-#ifndef HOMETHEATERFACADE_H
-#define HOMETHEATERFACADE_H
+# #ifndef HOMETHEATERFACADE_H
+# #define HOMETHEATERFACADE_H
 #include <QString>
 #include <iostream>
 #include "amplifier.h"
