@@ -1,3 +1,7 @@
+Класс Screen реализовываем для того, чтобы опустить экран.
+***
+
+
 1. #ifndef SCREEN_H
 1. #define SCREEN_H
 1. #include <QString>
