@@ -3,7 +3,7 @@
 1. #include <QString>
 1. #include <iostream>
 
-1. /*#include "tuner.h"
+1. #include "tuner.h"
 1. #include "dvdplayer.h"
 1. #include "cdplayer.h"*/
 1. class Tuner;
