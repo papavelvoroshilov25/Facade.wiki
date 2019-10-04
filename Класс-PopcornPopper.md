@@ -1,4 +1,6 @@
 Класс PopcornPopper используется для того, чтобы включить аппарат для попкорна, запустить приготовление попкорна.
+***
+
 1. #ifndef POPCORNPOPPER_H
 1. #define POPCORNPOPPER_H
 1. #include <QString>
