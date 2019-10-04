@@ -1,3 +1,7 @@
+Класс DVDPlayer используется для включения DVD-проигрывателя.
+
+***
+
 1. #ifndef DVDPLAYER_H
 1. #define DVDPLAYER_H
 1. #include <QString>
@@ -28,3 +32,4 @@
 1. };
 
 1. #endif // DVDPLAYER_H
+***
