@@ -35,3 +35,6 @@
 1. };
 
 1. #endif // HOMETHEATERFACADE_H
+
+## Пояснение 
+
