@@ -37,4 +37,5 @@
 1. #endif // HOMETHEATERFACADE_H
 
 ## Пояснение 
-
+ ![image](https://github.com/papavelvoroshilov25/Facade/blob/master/HomeTheaterFacade.JPG)
+ ![image](https://github.com/papavelvoroshilov25/Facade/blob/master/HomeTheaterFacade(2).JPG)
