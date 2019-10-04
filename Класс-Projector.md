@@ -1,3 +1,6 @@
+Класс Projector предназначен для включения проектора
+***
+
 1. #ifndef PROJECTOR_H
 1. #define PROJECTOR_H
 1. #include <QString>
